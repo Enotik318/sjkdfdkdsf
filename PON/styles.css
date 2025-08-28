@@ -1,0 +1,30 @@
+body {
+  background-image: url(im/shakal.jpg);
+  background-size: cover;
+  font-family: cursive;
+  font-style: inherit;
+  text-align: center;
+}
+
+h1 {
+  font-family: cursive;
+  text-align: center;
+  font-size: 100px;
+}
+h2 {
+
+  text-align: center;
+
+
+  margin: 34px;
+  border: 55px;
+}
+hr {
+  color: rgb(0, 17, 255);
+}
+
+.ddd {
+  width: 600px;
+  height: 600px;
+}
+

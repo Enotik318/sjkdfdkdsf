@@ -1,0 +1,68 @@
+body {
+  background-image: url(im/6430237561.jpg);
+  background-size: cover;
+  font-family: cursive;
+  font-style: inherit;
+}
+
+h1 {
+  text-align: center;
+  font-size: 100px;
+}
+h2 {
+  text-align: center;
+}
+h4 {
+  text-align: center;
+
+  margin: 34px;
+  border: 55px;
+}
+main {
+  text-align: center;
+
+  margin: 34px;
+  border: 55px;
+}
+aside {
+  text-align: center;
+
+  margin: 34px;
+  border: 55px;
+}
+hr {
+  color: rgb(87, 76, 76);
+}
+table {
+  display: flex;
+  justify-content: center;
+}
+
+footer {
+  background-size: cover;
+  font-family: cursive;
+  font-style: inherit;
+  text-align: left;
+}
+section {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  height: 150px;
+}
+.rrr {
+  width: 150px;
+  transition-property: all;
+  text-decoration: 0.2s;
+  transition-timing-function: ease;
+  transition-delay: 0s;
+}
+.rrr:hover {
+  scale: 5;
+  rotate: 120deg;
+}
+debil {
+  justify-content: center;
+  gap: 30px;
+  height: 150px;
+}
